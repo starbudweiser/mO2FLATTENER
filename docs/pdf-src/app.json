@@ -1,0 +1,15 @@
+{
+  "nom": "mO2FLATTENER",
+  "lettre": 0,
+  "accent": "#e5483a",
+  "version": "2.0.3",
+  "date": ["25 décembre 2026", "December 25, 2026"],
+  "collection": "Skyrim Mac Toolkit",
+  "auteurs": "Starbudweiser & Claude Code (Anthropic)",
+  "licence": "MIT",
+  "depot": "github.com/starbudweiser/mO2FLATTENER",
+  "icone": "../../assets/icon.png",
+  "img": "../img",
+  "sortie": "..",
+  "documents": ["presentation", "guide"]
+}
